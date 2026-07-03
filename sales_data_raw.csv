@@ -1,0 +1,21 @@
+Order_ID,Order_Date,Product,Category,Sales,Customer,City
+1001,01/01/2025,Laptop,Electronics,55000,Rahul Sharma,Delhi
+1002,2025-01-03,Mouse,Electronics,800,Amit Verma,Mumbai
+1003,5 Jan 2025,Keyboard,Electronics,1500,Priya Gupta,Delhi
+1004,2025/01/08,Laptop,Electronics,55000,Rohan Singh,Pune
+1005,10-01-2025,Monitor,Electronics,,Anjali Jain,Jaipur
+1006,2025-01-12,Mouse,Electronics,800,Vikas Kumar,Lucknow
+1007,15/01/2025,Laptop ,Electronics,55000,Neha Sharma,Delhi
+1007,15/01/2025,Laptop ,Electronics,55000,Neha Sharma,Delhi
+1008,2025-02-01,Keyboard,Electronics,1500,Raj Gupta,Mumbai
+1009,02/02/2025,Monitor,Electronics,12000,Sneha Jain,Pune
+1010,2025/02/05,Mouse,Electronics,800,Aryan Verma,Delhi
+1011,7 Feb 2025,Laptop,Electronics,55000,Manish Kumar,Jaipur
+1012,2025-02-12,Keyboard,Electronics,1500,Deepak Singh,Lucknow
+1013,15/02/2025,Monitor,Electronics,12000,Karan Gupta,Mumbai
+1014,2025-03-01,Laptop,Electronics,55000,Shivam Jain,Delhi
+1015,03/03/2025,Mouse,Electronics,800,Ritika Sharma,Pune
+1016,2025/03/05,Keyboard,Electronics,1500,Aditya Verma,Jaipur
+1017,8 Mar 2025,Monitor,Electronics,12000,Sakshi Gupta,Lucknow
+1018,2025-03-10,Laptop,Electronics,,Nitin Kumar,Delhi
+1019,15/03/2025,Mouse,Electronics,800,Pooja Jain,Mumbai
